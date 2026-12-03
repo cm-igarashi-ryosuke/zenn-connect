@@ -1,5 +1,5 @@
 ---
-title: "Microsoft Fabric の試用版で、ダミーデータから店舗別の売上グラフを作る"
+title: "【チュートリアル】Microsoft Fabric の試用版で、ダミーデータから売上グラフを作る"
 emoji: "☕"
 type: "tech"
 topics: ["microsoftfabric", "powerbi", "sql", "データ分析"]
